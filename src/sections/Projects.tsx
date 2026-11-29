@@ -348,6 +348,44 @@ export default function Projects() {
                     loading="lazy"
                 />
             </article>
+            <aside
+                className="compact-project"
+                aria-labelledby="lighthouse-passport-heading"
+            >
+                <a
+                    href="/assets/lighthouse-passport-explore.png"
+                    aria-label="View full Lighthouse Passport screenshot"
+                >
+                    <img
+                        src="/assets/lighthouse-passport-explore.png"
+                        alt="Lighthouse Passport Android app showing lighthouse search, visit controls and the 68th Street Crib in Illinois"
+                        width="1080"
+                        height="2340"
+                        loading="lazy"
+                    />
+                </a>
+                <div>
+                    <p className="eyebrow">Android / Personal pilot</p>
+                    <h3 id="lighthouse-passport-heading">
+                        Lighthouse Passport
+                    </h3>
+                    <p>
+                        I built an offline-first travel companion for exploring
+                        1,429 standing US lighthouses. Search a list or map,
+                        record visits and photos, and collect state stamps in a
+                        personal Passport, with JSON backups and PNG exports.
+                    </p>
+                    <p className="project-stack">
+                        Java / JavaScript / IndexedDB / Leaflet
+                    </p>
+                    <a
+                        className="text-link"
+                        href="/assets/lighthouse-passport-explore.png"
+                    >
+                        View app screenshot
+                    </a>
+                </div>
+            </aside>
             <section
                 className="hackathon-section"
                 aria-labelledby="hackathon-heading"

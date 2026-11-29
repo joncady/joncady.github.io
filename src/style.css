@@ -1213,6 +1213,45 @@ details[open] > summary:after {
     }
 }
 
+.compact-project {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    max-width: 680px;
+    margin-top: 50px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+}
+.compact-project img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+}
+.compact-project .eyebrow {
+    margin-bottom: 8px;
+}
+.compact-project h3 {
+    font: 600 1.15rem var(--sans);
+    letter-spacing: -0.02em;
+}
+.compact-project p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 12px 0;
+}
+.compact-project .text-link {
+    font-size: 0.875rem;
+}
+@media (max-width: 420px) {
+    .compact-project {
+        grid-template-columns: 80px minmax(0, 1fr);
+        align-items: start;
+        gap: 16px;
+    }
+}
 .hackathon-section {
     margin-top: 70px;
     padding-top: 55px;
